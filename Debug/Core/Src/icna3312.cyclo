@@ -1,0 +1,8 @@
+../Core/Src/icna3312.c:31:6:ICNA3312_Init	1
+../Core/Src/icna3312.c:62:6:ICNA3312_QSPI_SendCommand	1
+../Core/Src/icna3312.c:89:6:ICNA3312_QSPI_SendData	1
+../Core/Src/icna3312.c:115:6:ICNA3312_WriteParameter	1
+../Core/Src/icna3312.c:128:6:ICNA3312_WriteRegister	1
+../Core/Src/icna3312.c:146:6:ICNA3312_AddressSet	1
+../Core/Src/icna3312.c:177:6:ICNA3312_Fill	3
+../Core/Src/icna3312.c:224:6:ICNA3312_ShowPicture	2
